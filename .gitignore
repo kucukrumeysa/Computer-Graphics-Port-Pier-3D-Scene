@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+*.env
+*.egg-info/
+*.egg
+dist/
+build/
+coverage/
+htmlcov/
+.pytest_cache/
+
+# Optional editor files
+.vscode/
+.idea/
+*.swp

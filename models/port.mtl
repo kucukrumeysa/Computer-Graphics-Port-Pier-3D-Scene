@@ -1,0 +1,59 @@
+# Blender MTL File: 'None'
+# Material Count: 4
+
+newmtl Material.001
+Ns 225.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump ground\\yer_DefaultMaterial_Normal.png
+map_Kd ground\\yer_DefaultMaterial_BaseColor.png
+map_Ns ground\\yer_DefaultMaterial_Roughness.png
+refl ground\\yer_DefaultMaterial_Metallic.png
+
+newmtl Material.002
+Ns 225.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump sea\\deniz_Water_Normal.png
+map_Kd sea\\deniz_Water_BaseColor.png
+map_Ns sea\\deniz_Water_Roughness.png
+map_d sea\\RGB.png
+refl sea\\deniz_Water_Metallic.png
+
+newmtl Material.003
+Ns 225.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump scaffolding\\iskelelow_DefaultMaterial_Normal.png
+map_Kd scaffolding\\iskelelow_DefaultMaterial_BaseColor.png
+map_Ns scaffolding\\iskelelow_DefaultMaterial_Roughness.png
+refl scaffolding\\iskelelow_DefaultMaterial_Metallic.png
+
+newmtl Material.004
+Ns 225.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump bot\\kayıklow_DefaultMaterial_Normal.png
+map_Kd bot\\kayıklow_DefaultMaterial_BaseColor.png
+map_Ns bot\\kayıklow_DefaultMaterial_Roughness.png
+refl bot\\kayıklow_DefaultMaterial_Metallic.png
